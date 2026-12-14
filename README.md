@@ -1,6 +1,6 @@
 # DuncanU
 
-Open-source training resources for corporate aircraft avionics technicians, focusing on civilian business jets and corporate turboprops manufactured from 2006 onward. Mature technology remains relevant where fitted to supported aircraft. Legacy-only equipment is background material rather than a core training subject.
+Open-source training resources for corporate aircraft avionics technicians, focusing on civilian business jets and corporate turboprops manufactured from 2000 onward. Mature technology remains relevant where fitted to supported aircraft. Legacy-only equipment is background material rather than a core training subject.
 
 The lessons emphasize theory of operation, equipment, signal flow, installation, testing and troubleshooting. They are introductory technical references, not aircraft-specific test procedures.
 
@@ -124,8 +124,3 @@ Each core lesson is designed for **approximately 5–7 minutes**, with optional 
 
 **[Attitude Indicator](Attitude%20Indicator/Quick%20Lesson.md)** — 3 min · [Full reference](Attitude%20Indicator/README.md)
 
-------------------------------------------------------------------------------------------------------------
-
-### Primary Reference
-
-[FAA Aviation Maintenance Technician Handbook – Airframe (FAA-H-8083-31B)](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf)
